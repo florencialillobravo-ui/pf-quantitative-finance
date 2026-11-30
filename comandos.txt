@@ -1,15 +1,17 @@
-# comadnos de phyton
+# COMANDOS DE PYTHON 
 
 # crear un ambiente virtual
-phyton3c -m venv .venv
+python3 -m venv .venv
 
 #activar ambeinte virtual
 source .venv/bin/activate
 
 #instalar librerias desde archivo requeriments
 pip3 install -r requeriments.txt
+#Si no funciona el comando anterior
+pip install --upgrade pip
 
-#comandos de Git
+# COMANDOS DE GIT
 
 #revisar estado
 git status
@@ -22,3 +24,6 @@ git commit -m "backup"
 
 #cargar cambios al repositorio
 git push origin main
+
+#Correr la aplicación
+streamlit run app.py
